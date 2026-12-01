@@ -1,0 +1,51 @@
+backend:
+  name: github
+  repo: yn99hw6mtp-cell/ryanfurnitures
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+
+media_folder: assets/products
+public_folder: /assets/products
+
+collections:
+  - name: products
+    label: Products
+    description: Add furniture to the public product gallery. Upload a photo, video, or both.
+    files:
+      - name: catalog
+        label: Furniture catalogue
+        file: data/products.json
+        fields:
+          - label: Products
+            name: products
+            widget: list
+            summary: "{{fields.name}} — {{fields.category}}"
+            fields:
+              - label: Product name
+                name: name
+                widget: string
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - Chairs
+                  - Kitchen Cabinets
+                  - Beds
+                  - Cabinets
+                  - Sofas
+                  - Custom Furniture
+              - label: Photo
+                name: image
+                widget: image
+                required: false
+                hint: Choose a photo from your phone or paste an image URL.
+              - label: Product video
+                name: video
+                widget: file
+                required: false
+                hint: Optional. Upload a short MP4 video from your phone.
+              - label: Description
+                name: description
+                widget: text
+                required: false
