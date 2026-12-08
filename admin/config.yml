@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: yn99hw6mtp-cell/ryanfurnitures
+  repo: fridauslamin7-ux/ryanfurnitures
   branch: main
   base_url: https://api.netlify.com
   auth_endpoint: auth
