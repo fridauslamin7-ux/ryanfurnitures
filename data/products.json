@@ -1,24 +1,151 @@
 {
   "products": [
-    {"name":"Classic wooden chair","category":"Chairs","image":"https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85","video":"","description":""},
-    {"name":"Upholstered accent chair","category":"Chairs","image":"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85","video":"","description":""},
-    {"name":"Contemporary lounge chair","category":"Chairs","image":"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85","video":"","description":""},
-    {"name":"Dark kitchen with island","category":"Kitchen Cabinets","image":"assets/kitchen-dark-island.jpeg","video":"","description":""},
-    {"name":"Bright kitchen with central island","category":"Kitchen Cabinets","image":"assets/kitchen-white-island.jpeg","video":"assets/product-video-1.mp4","description":""},
-    {"name":"Walnut kitchen island","category":"Kitchen Cabinets","image":"assets/kitchen-walnut-island.jpeg","video":"","description":""},
-    {"name":"Gray and white kitchen island","category":"Kitchen Cabinets","image":"assets/kitchen-gray-island.jpeg","video":"","description":""},
-    {"name":"Kitchen cabinetry","category":"Kitchen Cabinets","image":"assets/kitchen-cabinets.jpg","video":"assets/product-video-5.mp4","description":""},
-    {"name":"Sink cabinet","category":"Kitchen Cabinets","image":"assets/kitchen-sink-cabinet.jpg","video":"","description":""},
-    {"name":"Wooden bed with bedside tables","category":"Beds","image":"assets/bed-with-nightstands-1.jpg","video":"assets/product-video-2.mp4","description":""},
-    {"name":"Bed and nightstand set","category":"Beds","image":"assets/bed-with-nightstands-2.jpg","video":"","description":""},
-    {"name":"Bedroom style inspiration","category":"Beds","image":"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85","video":"","description":""},
-    {"name":"Wood-finish sliding wardrobe","category":"Cabinets","image":"assets/wardrobe-wood-sliding.jpeg","video":"assets/product-video-4.mp4","description":""},
-    {"name":"Open white wardrobe storage","category":"Cabinets","image":"assets/white-wardrobe-open.jpg","video":"","description":""},
-    {"name":"Full-height white wardrobe","category":"Cabinets","image":"assets/white-wardrobe-closed.jpg","video":"","description":""},
-    {"name":"Black and cream sofa set","category":"Sofas","image":"assets/sofa-set.jpeg","video":"assets/product-video-3.mp4","description":""},
-    {"name":"Contemporary lounge sofa","category":"Sofas","image":"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85","video":"","description":""},
-    {"name":"Wooden bed and bedside set","category":"Custom Furniture","image":"assets/bed-with-nightstands-1.jpg","video":"","description":""},
-    {"name":"Kitchen cabinetry project","category":"Custom Furniture","image":"assets/kitchen-cabinets.jpg","video":"","description":""},
-    {"name":"Wardrobe storage project","category":"Custom Furniture","image":"assets/white-wardrobe-open.jpg","video":"","description":""}
+    {
+      "name": "Classic wooden chair",
+      "category": "Chairs",
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=85",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Upholstered accent chair",
+      "category": "Chairs",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Contemporary lounge chair",
+      "category": "Chairs",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Dark kitchen with island",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-dark-island.jpeg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Bright kitchen with central island",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-white-island.jpeg",
+      "video": "assets/product-video-1.mp4",
+      "description": ""
+    },
+    {
+      "name": "Walnut kitchen island",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-walnut-island.jpeg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Gray and white kitchen island",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-gray-island.jpeg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Kitchen cabinetry",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-cabinets.jpg",
+      "video": "assets/product-video-5.mp4",
+      "description": ""
+    },
+    {
+      "name": "Sink cabinet",
+      "category": "Kitchen Cabinets",
+      "image": "assets/kitchen-sink-cabinet.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Wooden bed with bedside tables",
+      "category": "Beds",
+      "image": "assets/bed-with-nightstands-1.jpg",
+      "video": "assets/product-video-2.mp4",
+      "description": ""
+    },
+    {
+      "name": "Bed and nightstand set",
+      "category": "Beds",
+      "image": "assets/bed-with-nightstands-2.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Bedroom style inspiration",
+      "category": "Beds",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Wood-finish sliding wardrobe",
+      "category": "Cabinets",
+      "image": "assets/wardrobe-wood-sliding.jpeg",
+      "video": "assets/product-video-4.mp4",
+      "description": ""
+    },
+    {
+      "name": "Open white wardrobe storage",
+      "category": "Cabinets",
+      "image": "assets/white-wardrobe-open.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Full-height white wardrobe",
+      "category": "Cabinets",
+      "image": "assets/white-wardrobe-closed.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Black and cream sofa set",
+      "category": "Sofas",
+      "image": "assets/sofa-set.jpeg",
+      "video": "assets/product-video-3.mp4",
+      "description": ""
+    },
+    {
+      "name": "Contemporary lounge sofa",
+      "category": "Sofas",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Wooden bed and bedside set",
+      "category": "Custom Furniture",
+      "image": "assets/bed-with-nightstands-1.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Kitchen cabinetry project",
+      "category": "Custom Furniture",
+      "image": "assets/kitchen-cabinets.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "name": "Wardrobe storage project",
+      "category": "Custom Furniture",
+      "image": "assets/white-wardrobe-open.jpg",
+      "video": "",
+      "description": ""
+    },
+    {
+      "image": "/assets/products/4fa09083-7103-47d0-bacc-952f19c033db.jpeg",
+      "name": "Black and White Kitchen Cabinet ",
+      "category": "Kitchen Cabinets",
+      "video": "/assets/products/116bdceb-144e-4c30-938d-1126be4cbe16.mov",
+      "description": "Modern Black & White Kitchen Cabinet - GH₵25,000*\n*By Ryan Furniture*\n\nUpgrade your kitchen with our beautiful *Black & White Kitchen Cabinet* from Ryan Furniture.\n\nThis modern design brings style, class, and neatness to your home. The black and white combination makes your kitchen look clean, bright, and expensive — while giving you all the storage you need.\n\n*What You Get:*\n\n- *Elegant Black & White Finish* - Modern and timeless, matches any home\n- *Made to Fit Your Kitchen* - We measure and build to fit your space perfectly\n- *Strong & Durable* - Built with quality materials to last for years\n- *Smart Storage* - Enough shelves, drawers and cabinets for your pots, plates and food items\n- *Easy to Clean* - Smooth surfaces that stay neat every day\n\n*Price: GH₵25,000*\n\nAt Ryan Furniture, we don’t just build cabinets — we build kitchens you will love to cook and spend time in.\n\n*Order Yours Today!*\nContact Ryan Furniture now to book your measurement and get your dream kitchen started."
+    }
   ]
 }
